@@ -47,11 +47,6 @@ async function handleSelectFolder() {
         </svg>
       </div>
 
-      <!-- Headline -->
-      <h2 class="text-welcome font-bold text-truck-500 mb-2 tracking-tight">
-        Feed me your msg files, Will
-      </h2>
-
       <!-- Description -->
       <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 italic max-w-md mb-8">
         Drop or select. Accepts .msg files, folders containing .msg files, or .zip archives.

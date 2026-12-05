@@ -49,10 +49,6 @@ async function handleRulesClick() {
         </svg>
         <span>{{ navigationStore.isRulesOpen ? "Back to Parser" : "Rules & Labels" }}</span>
       </button>
-
-      <span class="text-subtitle italic text-truck-200 hidden md:inline select-none pl-2">
-        Feed me your msg files, Will
-      </span>
     </div>
   </header>
 </template>
